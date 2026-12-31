@@ -1,0 +1,31 @@
+sku,item_name,category,barcode,quantity,reorder_level,unit_price_usd,purchase_date,location
+SKU-1001,Handheld Barcode Scanner 1D,Scanners,629000100000,25,20,120,2023-09-13,Warehouse A
+SKU-1002,Handheld Barcode Scanner 2D,Scanners,629000100137,1,20,210,2022-05-23,Warehouse B
+SKU-1003,Wireless Barcode Scanner,Scanners,629000100274,4,5,260,2025-06-13,Warehouse A
+SKU-1004,Ring Scanner,Scanners,629000100411,0,10,390,2022-06-30,Dubai Office
+SKU-1005,Fixed Mount Scanner,Scanners,629000100548,4,20,480,2022-04-28,Dubai Office
+SKU-1006,Rugged Mobile Computer,Mobile Computers,629000100685,14,10,1450,2023-02-09,Dubai Office
+SKU-1007,Android Data Terminal,Mobile Computers,629000100822,4,5,980,2021-09-15,Warehouse A
+SKU-1008,Vehicle Mount Computer,Mobile Computers,629000100959,26,10,2100,2025-10-18,Dubai Office
+SKU-1009,Desktop Label Printer,Printers,629000101096,58,20,330,2026-01-31,Dubai Office
+SKU-1010,Industrial Label Printer,Printers,629000101233,31,15,1250,2023-01-07,Warehouse B
+SKU-1011,Mobile Receipt Printer,Printers,629000101370,4,5,420,2024-05-14,Abu Dhabi Store
+SKU-1012,ID Card Printer,Printers,629000101507,14,15,1100,2024-03-25,Warehouse A
+SKU-1013,Thermal Labels 100x50mm Roll,Consumables,629000101644,4,5,6,2025-09-09,Warehouse B
+SKU-1014,Thermal Labels 50x25mm Roll,Consumables,629000101781,25,15,4,2026-06-26,Abu Dhabi Store
+SKU-1015,Thermal Transfer Ribbon,Consumables,629000101918,16,5,9,2021-11-14,Dubai Office
+SKU-1016,Printhead Cleaning Kit,Consumables,629000102055,60,15,15,2024-12-05,Abu Dhabi Store
+SKU-1017,UHF RFID Reader,RFID,629000102192,2,20,1350,2022-01-19,Dubai Office
+SKU-1018,RFID Antenna,RFID,629000102329,2,20,240,2021-09-06,Dubai Office
+SKU-1019,RFID Label Roll,RFID,629000102466,9,20,95,2025-04-30,Dubai Office
+SKU-1020,RFID Hard Tag Pack,RFID,629000102603,3,5,120,2024-12-26,Warehouse B
+SKU-1021,Handheld RFID Reader,RFID,629000102740,3,5,1800,2021-08-30,Warehouse B
+SKU-1022,24-Port Network Switch,Networking,629000102877,24,15,310,2023-10-12,Abu Dhabi Store
+SKU-1023,Wireless Access Point,Networking,629000103014,79,20,190,2026-07-27,Warehouse A
+SKU-1024,Network Router,Networking,629000103151,7,10,275,2025-07-04,Dubai Office
+SKU-1025,Cat6 Patch Cable 2m,Networking,629000103288,6,10,5,2024-02-15,Abu Dhabi Store
+SKU-1026,Business Laptop,IT Equipment,629000103425,12,15,850,2023-08-04,Warehouse B
+SKU-1027,Rugged Tablet,IT Equipment,629000103562,8,5,1150,2022-09-12,Warehouse B
+SKU-1028,24-inch Monitor,IT Equipment,629000103699,11,10,160,2026-06-10,Warehouse B
+SKU-1029,Scanner Charging Cradle,Accessories,629000103836,34,15,85,2021-01-17,Warehouse B
+SKU-1030,Spare Scanner Battery,Accessories,629000103973,55,20,45,2025-02-21,Dubai Office
